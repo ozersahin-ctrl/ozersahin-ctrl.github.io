@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{t}from"./react-DlmbjZJV.js";var n=e(t(),1),r=`(min-width: 1024px)`;function i(e){let t=window.matchMedia(r);return t.addEventListener(`change`,e),()=>t.removeEventListener(`change`,e)}function a(){return(0,n.useSyncExternalStore)(i,()=>window.matchMedia(r).matches,()=>!1)}export{a as t};

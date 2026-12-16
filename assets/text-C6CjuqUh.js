@@ -1,0 +1,1 @@
+function e(e){return e.toLocaleLowerCase(`tr-TR`)}var t={ı:`i`,ğ:`g`,ü:`u`,ş:`s`,ö:`o`,ç:`c`};function n(n){return e(n).normalize(`NFC`).replace(/[ığüşöç]/g,e=>t[e]??e).replace(/\s+/g,` `).trim()}export{n as t};

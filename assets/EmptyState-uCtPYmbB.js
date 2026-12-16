@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-LKYXHABd.js";var t=e();function n({title:e,body:n,action:r,headingLevel:i=2}){let a=`h${i}`;return(0,t.jsxs)(`section`,{className:`flex max-w-[40rem] flex-col items-start gap-3 py-6`,children:[(0,t.jsx)(a,{className:i===1?`text-3xl`:`text-2xl`,children:e}),n?(0,t.jsx)(`p`,{className:`text-xl text-muted`,children:n}):null,r]})}export{n as t};

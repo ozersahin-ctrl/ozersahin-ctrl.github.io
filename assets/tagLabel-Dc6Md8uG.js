@@ -1,0 +1,1 @@
+function e(e,t){return/^[a-z_]+$/.test(e)?t(`journal.tagName.${e}`,{defaultValue:e}):e}export{e as t};

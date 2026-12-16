@@ -1,0 +1,1 @@
+function e(e,t){if(!e)return``;let n=e.trim().toUpperCase(),r=n===`UK`?`GB`:n;try{let e=new Intl.DisplayNames([t],{type:`region`}).of(r);return e&&e!==r?`${e} (${r})`:r}catch{return r}}export{e as t};

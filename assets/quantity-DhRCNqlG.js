@@ -1,0 +1,1 @@
+var e={tr:new Intl.NumberFormat(`tr-TR`,{maximumFractionDigits:3,useGrouping:!1}),en:new Intl.NumberFormat(`en-GB`,{maximumFractionDigits:3,useGrouping:!1})};function t(t,n=`tr`){return e[n].format(t)}export{t};

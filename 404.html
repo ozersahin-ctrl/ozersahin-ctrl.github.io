@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e2238" />
+    <meta name="description" content="Çevrimdışı çalışan dijital seyir defteri" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
+    <title>Rotta</title>
+    <script>
+      // First paint in the saved display (no white flash at night): copy the
+      // persisted zustand state (localStorage 'sc.display') onto <html> before
+      // the app loads. src/theme/displayStore.ts takes over from here.
+      try {
+        var saved = JSON.parse(localStorage.getItem('sc.display') || 'null');
+        var state = saved && saved.state;
+        if (state) {
+          var root = document.documentElement;
+          if (typeof state.theme === 'string' && /^[a-z-]+$/.test(state.theme)) {
+            root.setAttribute('data-theme', state.theme);
+          }
+          if (/^(normal|dark|night|daylight)$/.test(state.display)) {
+            root.setAttribute('data-display', state.display);
+          }
+          if (typeof state.reduceMotion === 'boolean') {
+            root.setAttribute('data-reduce-motion', String(state.reduceMotion));
+          }
+          if (state.display === 'night') root.style.background = '#000';
+          if (state.display === 'dark') root.style.background = '#0f1419';
+        }
+      } catch (e) {
+        // Storage blocked or corrupt: the app applies its defaults.
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-k4d43R7z.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DlmbjZJV.js">
+    <link rel="modulepreload" crossorigin href="/assets/useTranslation-8qM9nElV.js">
+    <link rel="modulepreload" crossorigin href="/assets/resources-CpAxHuA-.js">
+    <link rel="modulepreload" crossorigin href="/assets/locale-YNoHWfeP.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-7y9sWmk5.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-BmIWASIF.js">
+    <link rel="modulepreload" crossorigin href="/assets/schema-CwC8U6U6.js">
+    <link rel="modulepreload" crossorigin href="/assets/dexie-react-hooks-B8-tp0gD.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-DBAMlEUY.js">
+    <link rel="modulepreload" crossorigin href="/assets/anchor-CPduZmCP.js">
+    <link rel="modulepreload" crossorigin href="/assets/flag-jvcSjad7.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-C1aAdNVB.js">
+    <link rel="modulepreload" crossorigin href="/assets/buttons-lFBBj7Se.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-LKYXHABd.js">
+    <link rel="modulepreload" crossorigin href="/assets/datetime-wfxG0oP3.js">
+    <link rel="modulepreload" crossorigin href="/assets/calendarDate-BiVzwz3Y.js">
+    <link rel="modulepreload" crossorigin href="/assets/units-CHonAocw.js">
+    <link rel="modulepreload" crossorigin href="/assets/maintenanceModel-CAAToC40.js">
+    <link rel="modulepreload" crossorigin href="/assets/estimateBasis-DpkmJU4_.js">
+    <link rel="modulepreload" crossorigin href="/assets/upcoming-9bRv9LC4.js">
+    <link rel="modulepreload" crossorigin href="/assets/documentsModel-C-_mhRJJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/settings-dZrqv85E.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DelaaVwT.js">
+    <link rel="modulepreload" crossorigin href="/assets/platform-DsGnULLI.js">
+    <link rel="modulepreload" crossorigin href="/assets/useCurrentVessel-BAdoOKJQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/distance-Fd4NB8af.js">
+    <link rel="modulepreload" crossorigin href="/assets/context-DN1mdJYk.js">
+    <link rel="modulepreload" crossorigin href="/assets/mutations-FQNLb0di.js">
+    <link rel="modulepreload" crossorigin href="/assets/home-Dw4VGoqX.js">
+    <link rel="modulepreload" crossorigin href="/assets/mutate-DcHRPGWQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/wakeLock-fFWurJBg.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-bOHMuU3c.js">
+    <link rel="modulepreload" crossorigin href="/assets/fuel-CJ9pD-sv.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-G1dAHu2f.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

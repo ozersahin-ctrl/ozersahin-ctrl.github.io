@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`tr-TR`,{maximumFractionDigits:2,useGrouping:!1}),t=t=>e.format(t),n=new Intl.NumberFormat(`tr-TR`,{maximumFractionDigits:0}),r=e=>n.format(e),i=new Intl.NumberFormat(`tr-TR`,{maximumFractionDigits:1}),a=e=>i.format(e);export{t as n,r,a as t};

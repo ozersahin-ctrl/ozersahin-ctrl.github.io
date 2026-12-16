@@ -1,0 +1,1 @@
+.sc-photo-tint{isolation:isolate;position:relative}[data-display=night] .sc-photo-tint:not([data-revealed=true]):after{content:"";background:var(--sc-border-strong);mix-blend-mode:multiply;pointer-events:none;position:absolute;inset:0}.sc-night-only{display:none}[data-display=night] .sc-night-only{display:block}

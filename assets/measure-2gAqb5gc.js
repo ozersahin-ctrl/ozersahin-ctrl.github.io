@@ -1,0 +1,1 @@
+import{r as e}from"./units-CHonAocw.js";function t(t){let n=Number.isInteger(t)?0:Math.min(3,String(t).split(`.`)[1]?.length??0);return e(t,n)}function n(e,t){let n=String(e);return t===`tr`?n.replace(`.`,`,`):n}export{n,t};

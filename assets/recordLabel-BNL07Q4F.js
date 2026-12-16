@@ -1,0 +1,1 @@
+var e=[`name`,`title`,`decision`,`description`,`device`,`file_name`,`part_no`,`place_name`,`note`,`notes`],t=80;function n(n){let r=n;for(let n of e){let e=r[n];if(typeof e!=`string`)continue;let i=e.replace(/\s+/g,` `).trim();if(i)return i.length>t?`${i.slice(0,79).trimEnd()}…`:i}return null}export{n as t};

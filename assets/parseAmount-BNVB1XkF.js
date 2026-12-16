@@ -1,0 +1,1 @@
+import{t as e}from"./parseNumber-B0uAEsfw.js";function t(t){if(!t.trim())return{ok:!0,value:null};let n=e(t);return n===null?{ok:!1,error:`invalid`}:n<0?{ok:!1,error:`negative`}:{ok:!0,value:n}}export{t};

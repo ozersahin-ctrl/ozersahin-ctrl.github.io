@@ -1,0 +1,1 @@
+import{t as e}from"./dist-DelaaVwT.js";function t(){return e.isNativePlatform()}function n(){return e.getPlatform()===`ios`}function r(e){return n()?`${e}Ios`:e}export{t as n,r,n as t};

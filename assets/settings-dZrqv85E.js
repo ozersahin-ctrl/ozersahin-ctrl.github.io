@@ -1,0 +1,1 @@
+import{t as e}from"./dexie-react-hooks-B8-tp0gD.js";import{t}from"./schema-CwC8U6U6.js";async function n(e){return(await t.settings.get(e))?.value}async function r(e,n){await t.settings.put({key:e,value:n})}function i(t){let r=e(async()=>({value:await n(t)}),[t]);return{loading:r===void 0,value:r?.value}}export{r as n,i as r,n as t};

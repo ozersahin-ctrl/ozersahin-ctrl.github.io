@@ -1,0 +1,1 @@
+var e=[`tr`,`en`,`ru`,`fr`,`hr`],t={tr:`tr-TR`,en:`en-GB`,ru:`ru-RU`,fr:`fr-FR`,hr:`hr-HR`};function n(e){return t[e.slice(0,2)]??t.tr}export{n,e as t};

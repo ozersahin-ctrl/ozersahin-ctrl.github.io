@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rotta">
+  <!-- Rotta, small sizes: the same rose without the degree ticks, heavier ring. -->
+  <rect width="512" height="512" fill="#0e2238"/>
+  <g id="mark">
+    <circle cx="256" cy="256" r="172" fill="none" stroke="#c9a45c" stroke-width="14"/>
+    <path d="M346.5 165.5L265.9 217.8L256 256zM346.5 346.5L294.2 265.9L256 256zM165.5 346.5L246.1 294.2L256 256zM165.5 165.5L217.8 246.1L256 256z" fill="#c9a45c" fill-opacity=".75"/>
+    <path d="M346.5 165.5L294.2 246.1L256 256zM346.5 346.5L265.9 294.2L256 256zM165.5 346.5L217.8 265.9L256 256zM165.5 165.5L246.1 217.8L256 256z" fill="#c9a45c" fill-opacity=".45"/>
+    <path d="M256.0 92.0L226.0 222.0L256 256z" fill="#c9a45c"/>
+    <path d="M256.0 92.0L286.0 222.0L256 256z" fill="#e3c27f"/>
+    <path d="M420.0 256.0L290.0 226.0L256 256zM256.0 420.0L286.0 290.0L256 256zM92.0 256.0L222.0 286.0L256 256z" fill="#f4f1ea"/>
+    <path d="M420.0 256.0L290.0 286.0L256 256zM256.0 420.0L226.0 290.0L256 256zM92.0 256.0L222.0 226.0L256 256z" fill="#cfd3d8"/>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+var e=/^-?\d+(?:[.,]\d+)?$/,t=/^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$/;function n(n,r={}){let i=n.replace(/\s/g,``),a;if(r.thousands&&t.test(i))a=i.replace(/\./g,``).replace(`,`,`.`);else if(e.test(i))a=i.replace(`,`,`.`);else return null;let o=Number(a);return Number.isFinite(o)?o:null}export{n as t};

@@ -1,0 +1,1 @@
+var e={TRY:`TL`,EUR:`€`,USD:`$`,GBP:`£`},t=new Intl.NumberFormat(`tr-TR`,{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:!0});function n(n,r){let i=t.format(Math.abs(n));return`${n<0&&i!==`0,00`?`-`:``}${i} ${e[r]}`}export{n as t};

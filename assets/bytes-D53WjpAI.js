@@ -1,0 +1,1 @@
+var e=[`B`,`KB`,`MB`,`GB`];function t(t,n=`tr`){let r=Math.max(0,t),i=0;for(;r>=1e3&&i<e.length-1;)r/=1e3,i++;let a=i===0||r>=10?0:1;return`${new Intl.NumberFormat(n,{maximumFractionDigits:a,minimumFractionDigits:0}).format(r)} ${e[i]}`}export{t};

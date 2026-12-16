@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-Drjx3bLN.js","assets/dist-DelaaVwT.js"])))=>i.map(i=>d[i]);
+import{s as e}from"./dist-DelaaVwT.js";import{t}from"./preload-helper-7y9sWmk5.js";var n=e(`BackgroundGeolocation`,{web:()=>t(()=>import(`./web-Drjx3bLN.js`).then(e=>new e.BackgroundGeolocationWeb),__vite__mapDeps([0,1]))});export{n as BackgroundGeolocation};
