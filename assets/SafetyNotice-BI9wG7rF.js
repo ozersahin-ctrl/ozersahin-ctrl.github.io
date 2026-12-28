@@ -1,1 +1,0 @@
-import{or as e,wr as t}from"./index-DfXgTuaY.js";import{t as n}from"./jsx-runtime-LKYXHABd.js";var r=n();function i({className:n=``}){let{t:i}=t();return(0,r.jsxs)(`p`,{role:`note`,className:[`flex items-start gap-2 text-muted`,n].join(` `),children:[(0,r.jsx)(e,{"aria-hidden":!0,size:24,strokeWidth:2.25,className:`mt-0.5 shrink-0`}),i(`safety.notice`)]})}export{i as t};

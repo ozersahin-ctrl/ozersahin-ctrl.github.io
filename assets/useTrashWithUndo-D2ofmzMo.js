@@ -1,0 +1,1 @@
+import{n as e}from"./i18n-fChDj1V5.js";import{a as t,i as n}from"./mutate-sHShNo9Q.js";import{w as r}from"./index-DYe7eEzv.js";async function i(i,a,o){await t(i,a),r({message:e.t(`trash.toast.moved`,{label:o}),action:{label:e.t(`trash.toast.undo`),run:async()=>{try{await n(i,a)}catch{r({message:e.t(`trash.toast.undoFailed`)})}}}})}export{i as t};
